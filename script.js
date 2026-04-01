@@ -144,6 +144,31 @@ gsap.from('.project-card', {
     ease: 'power4.out'
 });
 
+// Experience Timeline Animation
+gsap.from('.timeline-item', {
+    scrollTrigger: {
+        trigger: '.experience',
+        start: 'top 70%',
+    },
+    opacity: 0,
+    x: -30,
+    duration: 1,
+    stagger: 0.3,
+    ease: 'power3.out'
+});
+
+// Education Section Animation
+gsap.from('.edu-card', {
+    scrollTrigger: {
+        trigger: '.education',
+        start: 'top 80%',
+    },
+    opacity: 0,
+    scale: 0.95,
+    duration: 1.2,
+    ease: 'power2.out'
+});
+
 // --- INTERACTIVE ELEMENTS ---
 
 // Score Counter (Game Feel)
